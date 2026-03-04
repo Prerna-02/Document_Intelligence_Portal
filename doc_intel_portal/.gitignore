@@ -1,0 +1,22 @@
+# env
+.env
+.env.*
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# node
+node_modules/
+dist/
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+data/sample_docs/*
+!data/sample_docs/.gitkeep

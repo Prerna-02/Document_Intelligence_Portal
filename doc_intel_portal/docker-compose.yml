@@ -1,0 +1,15 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: docintel_db
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-docintel}
+      POSTGRES_USER: ${POSTGRES_USER:-docintel_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-docintel_pass}
+    ports:
+      - "5432:5432"
+    volumes:
+      - docintel_pgdata:/var/lib/postgresql/data
+
+volumes:
+  docintel_pgdata:
